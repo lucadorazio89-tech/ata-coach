@@ -1,13 +1,13 @@
 {
  "schema": "ata-coach-feed/1",
- "updatedAt": "2026-12-29T22:44:02.425Z",
+ "updatedAt": "2026-12-30T22:47:46.858Z",
  "note": "Link trovati sui siti ufficiali del Ministero e dell'Ufficio scolastico. Tocca un titolo per aprire la pagina originale.",
  "sources": [
   {
    "id": "mim-graduatorie-ata",
    "name": "Ministero – pagina Graduatorie ATA",
    "url": "https://www.istruzione.it/graduatorie-ata/",
-   "checkedAt": "2026-12-29T22:43:56.649Z",
+   "checkedAt": "2026-12-30T22:47:43.021Z",
    "ok": true,
    "found": 0
   },
@@ -15,7 +15,7 @@
    "id": "mim-home",
    "name": "Ministero – notizie in home page",
    "url": "https://www.mim.gov.it/",
-   "checkedAt": "2026-12-29T22:43:57.417Z",
+   "checkedAt": "2026-12-30T22:47:43.811Z",
    "ok": true,
    "found": 0
   },
@@ -23,7 +23,7 @@
    "id": "usr-veneto",
    "name": "Ufficio scolastico regionale del Veneto",
    "url": "https://istruzioneveneto.gov.it/",
-   "checkedAt": "2026-12-29T22:43:59.410Z",
+   "checkedAt": "2026-12-30T22:47:44.799Z",
    "ok": true,
    "found": 1
   },
@@ -31,7 +31,7 @@
    "id": "uat-padova",
    "name": "Ufficio scolastico di Padova e Rovigo",
    "url": "https://padova.istruzioneveneto.gov.it/",
-   "checkedAt": "2026-12-29T22:44:01.135Z",
+   "checkedAt": "2026-12-30T22:47:45.737Z",
    "ok": true,
    "found": 6
   }
@@ -334,5 +334,5 @@
    "firstSeen": "2026-10-16T09:55:03.369Z"
   }
  ],
- "heartbeat": "2026-12-05T14:27:34.028Z"
+ "heartbeat": "2026-12-30T22:47:46.858Z"
 }
